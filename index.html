@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Special Offer</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #08090b;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 520px;
+      margin: auto;
+      min-height: 100vh;
+      background: #0b0c0e;
+    }
+
+    /* TOP IMAGE */
+    .hero img {
+      width: 100%;
+      display: block;
+      height: auto;
+    }
+
+    /* GOLD OFFER BAR */
+    .offer {
+      background: linear-gradient(135deg, #c99d2e, #f1ca55, #bd8e1f);
+      color: #111;
+      text-align: center;
+      padding: 22px 12px;
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    /* CONTENT */
+    .content {
+      padding: 35px 22px 45px;
+      text-align: center;
+    }
+
+    .title {
+      font-size: 32px;
+      line-height: 1.2;
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .title span {
+      color: #e4b63c;
+    }
+
+    .subtitle {
+      color: #cfcfcf;
+      font-size: 17px;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 18px 15px;
+      margin: 14px 0;
+      border-radius: 14px;
+      text-decoration: none;
+      font-size: 21px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #e7b93f, #c89320);
+      color: #080808;
+      box-shadow: 0 6px 20px rgba(226, 181, 53, .22);
+    }
+
+    .btn-secondary {
+      border: 2px solid #d4a62f;
+      color: #e4b63c;
+      background: transparent;
+    }
+
+    .btn:active {
+      transform: scale(.98);
+    }
+
+    /* FEATURES */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .feature {
+      border: 1px solid #333;
+      border-radius: 14px;
+      padding: 22px 8px;
+      background: #111315;
+    }
+
+    .icon {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .feature h3 {
+      color: #e4b63c;
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .feature p {
+      color: #aaa;
+      font-size: 12px;
+    }
+
+    /* TRUST BOX */
+    .trust {
+      margin-top: 30px;
+      padding: 22px 15px;
+      border: 1px dashed #8f6d1f;
+      border-radius: 16px;
+      background: #0e1012;
+    }
+
+    .trust h2 {
+      color: #e4b63c;
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .trust p {
+      color: #ccc;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid #292929;
+      padding: 22px 15px;
+      text-align: center;
+      color: #777;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    @media (min-width: 700px) {
+      .page {
+        box-shadow: 0 0 50px rgba(0,0,0,.5);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="page">
+
+    <!-- TOP IMAGE -->
+    <div class="hero">
+      <img src="banner.jpg" alt="Special Offer">
+    </div>
+
+    <!-- OFFER -->
+    <div class="offer">
+      Special Welcome Offer
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <section class="content">
+
+      <h1 class="title">
+        Join <span>Our Platform</span> Now
+      </h1>
+
+      <p class="subtitle">
+        Create your account and explore our latest offers and features.
+      </p>
+
+      <!-- CTA -->
+      <a href="#" class="btn btn-primary">
+        SIGN UP NOW
+      </a>
+
+      <a href="#" class="btn btn-secondary">
+        LOGIN
+      </a>
+
+      <!-- FEATURES -->
+      <div class="features">
+
+        <div class="feature">
+          <div class="icon">🎁</div>
+          <h3>EXCLUSIVE OFFERS</h3>
+          <p>Special offers for members.</p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🛡️</div>
+          <h3>SECURE</h3>
+          <p>Your information is protected.</p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🎧</div>
+          <h3>24/7 SUPPORT</h3>
+          <p>Support whenever you need it.</p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">⚡</div>
+          <h3>FAST & EASY</h3>
+          <p>Simple and convenient experience.</p>
+        </div>
+
+      </div>
+
+      <!-- TRUST -->
+      <div class="trust">
+        <h2>Trusted & Secure</h2>
+        <p>
+          Enjoy a simple, secure and mobile-friendly experience.
+        </p>
+      </div>
+
+    </section>
+
+    <footer>
+      © 2026 All Rights Reserved
+    </footer>
+
+  </main>
+
+</body>
+  </html>
